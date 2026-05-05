@@ -1,5 +1,6 @@
 {
-  "name": "walk-bike-run-routing-worker",
+  // wrangler.jsonc
+  "name": "royal-haze-1e08",
   "main": "src/index.js",
   "compatibility_date": "2026-05-05",
   "workers_dev": true,
